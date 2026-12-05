@@ -8,7 +8,7 @@
   - [Vercel Native Awesome List](https://github.com/henryoman/awesome-vercel-native) awesome list for the Vercel Native ecosystem
   - [fast58](https://github.com/henryoman/fast58) modern base58 conversion libary for javascript
   - [TrenchClaw](https://github.com/henryoman/trenchclaw) super powered solana ai agent
-  - [chui](https://github.com/4everlabs/chui) instant messaging tui with OpenTUI
+  - [chui](https://github.com/4everlabs/chui) instant messaging tui (aol vibes)
   - [tree](https://github.com/4everlabs/tree) react library
   - [pump kit](https://github.com/henryoman/pump-kit) pump.fun typescript SDK for ai agents and trading bots using solana/kit 6
 
