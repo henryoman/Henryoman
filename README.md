@@ -1,8 +1,9 @@
 # henryoman
 
-- TS / next.js / Rust / Solana / Go / TUI's / trading bots / AI data scale & system design / CPU & GPU graphics programming 
+- TS / next.js / Rust / Solana / AI data scale & system design
 - Graphic design, music production (logic), DJ, and I also own a bar in Los Angeles called [Detour](https://detour.im)
 - currently working on:
+  - [Cardinal app](https://onelab.im/c) Platform for pro collectibles traders and researchers
   - [Memoir app](https://memoir.ag) Family based content sharing platform
   - [Vercel Native Awesome List](https://github.com/henryoman/awesome-vercel-native) awesome list for the Vercel Native ecosystem
   - [fast58](https://github.com/henryoman/fast58) modern base58 conversion libary for javascript
