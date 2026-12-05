@@ -1,6 +1,6 @@
 # henryoman
 
-- TS / Next.js / Svelte / Rust / Solana / Zig / regretfully Python / AI data scale & system design / Graphic Design
+- TS / Next.js / Svelte / Rust / Solana / Zig / AI data scale & system design / Graphic Design / Open source software
 - Used to do music production (logic), DJ, and I also own a bar in Los Angeles called [Detour](https://detour.im)
 - currently working on:
   - [Cardinal app](https://onelab.im/c) Platform for pro collectibles traders and researchers
