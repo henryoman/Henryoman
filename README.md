@@ -1,9 +1,8 @@
 # henryoman
 
 - TS / Next.js / Svelte / Rust / Solana / Zig / AI data scale & system design / Graphic Design / Open source software
-- mainly building [Cardinal](https://onelab.im/c)
+- mainly building [Cardinal](https://onelab.im/c) a data platform for collectibles
 - other open source projects:
-  - [Cardinal](https://onelab.im/c) Platform for pro collectibles traders and researchers
   - [Memoir](https://memoir.ag) Family based content sharing platform
   - [Vercel Native Awesome List](https://github.com/henryoman/awesome-vercel-native) awesome list for the Vercel Native ecosystem
   - [fast58](https://github.com/onelabresearch/fast58) modern base58 conversion libary for javascript
