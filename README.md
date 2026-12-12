@@ -2,7 +2,7 @@
 
 - TS / Svelte / Rust / Zig / AI data scale & system design / Graphic Design / Solana
 - Currently building [Cardinal](https://onelab.im/c) a data platform for collectibles
-- other open source projects:
+- other recent projects:
   - [Memoir](https://memoir.ag) Family based content sharing platform
   - [Vercel Native Awesome List](https://github.com/henryoman/awesome-vercel-native) awesome list for the Vercel Native ecosystem
   - [fast58](https://github.com/onelabresearch/fast58) modern base58 conversion libary for javascript
