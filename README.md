@@ -5,10 +5,10 @@
 - other recent projects:
   - [Memoir](https://memoir.ag) Family based content sharing platform
   - [Vercel Native Awesome List](https://github.com/henryoman/awesome-vercel-native) awesome list for the Vercel Native ecosystem
-  - [fast58](https://github.com/onelabresearch/fast58) modern base58 conversion libary for javascript
+  - [fast58](https://github.com/memoirlabs/fast58) modern base58 conversion libary for javascript
   - [TrenchClaw](https://github.com/henryoman/trenchclaw) super powered solana ai agent
   - [chui](https://github.com/onelabresearch/chui) instant messaging tui (aol vibes)
-  - [tree](https://github.com/4everlabs/tree) react library
+  - [tree](https://github.com/memoirlabs/tree) react library
   - [pump kit](https://github.com/henryoman/pump-kit) pump.fun typescript SDK for ai agents and trading bots using solana/kit 6
 
 ## Top Languages
