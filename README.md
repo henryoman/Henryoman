@@ -1,6 +1,6 @@
 # henryoman
 
-- TS / Svelte / Rust / Zig / AI data scale & system design / Graphic Design / Solana
+- TS / Svelte / Rust / Go / Zig / AI data scale & system design / Graphic Design / Solana
 - Currently building [Cardinal](https://onelab.im/c) a data platform for collectibles
 - other recent projects:
   - [Memoir](https://memoir.ag) Family based content sharing platform
