@@ -2,8 +2,9 @@
 
 - TS / Svelte / Rust / Go / Zig / AI data scale & system design / Graphic Design / Solana
 - Currently building [Cardinal](https://onelab.im/c) a data platform for collectibles
-- other recent projects:
+- other recent projects as technical and creative lead:
   - [Memoir](https://memoir.ag) Family based content sharing platform
+  - [Bronappetit](https://bronappetit.com) High end LA-based food blog
   - [Vercel Native Awesome List](https://github.com/henryoman/awesome-vercel-native) awesome list for the Vercel Native ecosystem
   - [fast58](https://github.com/memoirlabs/fast58) modern base58 conversion libary for javascript
   - [TrenchClaw](https://github.com/henryoman/trenchclaw) super powered solana ai agent
