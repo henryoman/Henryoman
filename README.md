@@ -1,6 +1,6 @@
 # henryoman
 
-- TS / Svelte / Rust / Go / Zig / AI data scale & system design / Graphic Design / Solana
+- UX / Solana / trade execution / TS / Svelte / Rust / Go / Zig / AI data scale & system design / graphic design / quantitative research 
 - Currently building [Cardinal](https://onelab.im/c) a data platform for collectibles
 - other recent projects as technical and creative lead:
   - [Memoir](https://memoir.ag) Family based content sharing platform
@@ -9,7 +9,7 @@
   - [fast58](https://github.com/memoirlabs/fast58) modern base58 conversion libary for javascript
   - [TrenchClaw](https://github.com/henryoman/trenchclaw) super powered solana ai agent
   - [chui](https://github.com/onelabresearch/chui) instant messaging tui (aol vibes)
-  - [tree](https://github.com/memoirlabs/tree) react library
+  - [tree](https://github.com/memoirlabs/tree) react library for building family trees and org charts
   - [pump kit](https://github.com/henryoman/pump-kit) pump.fun typescript SDK for ai agents and trading bots using solana/kit 6
 
 ## Top Languages
